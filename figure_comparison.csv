@@ -1,0 +1,25 @@
+panel_element,statistic,from_file,read_from_figure,figure_minus_file
+"A: Low sensory, Lower framing",mean,5.1188,5.1234,+0.0046
+"A: Low sensory, Lower framing",CI low,4.9152,4.9144,-0.0008
+"A: Low sensory, Lower framing",CI high,5.3223,5.3229,+0.0006
+"A: High sensory, Lower framing",mean,5.3031,5.2999,-0.0032
+"A: High sensory, Lower framing",CI low,5.1063,5.1057,-0.0007
+"A: High sensory, Lower framing",CI high,5.4999,5.5012,+0.0013
+"A: Low sensory, Higher framing",mean,5.3516,5.3536,+0.0020
+"A: Low sensory, Higher framing",CI low,5.1486,5.1482,-0.0004
+"A: Low sensory, Higher framing",CI high,5.5545,5.5555,+0.0010
+"A: High sensory, Higher framing",mean,5.9625,5.9622,-0.0003
+"A: High sensory, Higher framing",CI low,5.7968,5.7963,-0.0004
+"A: High sensory, Higher framing",CI high,6.1282,6.1293,+0.0010
+B: Framing-bundle effect | Low sensory,difference,0.2328,0.2321,-0.0008
+B: Framing-bundle effect | Low sensory,CI low,-0.0535,-0.0558,-0.0023
+B: Framing-bundle effect | Low sensory,CI high,0.5191,0.5199,+0.0008
+B: Framing-bundle effect | High sensory,difference,0.6594,0.6584,-0.0009
+B: Framing-bundle effect | High sensory,CI low,0.4031,0.4010,-0.0020
+B: Framing-bundle effect | High sensory,CI high,0.9157,0.9159,+0.0002
+B: Sensory effect | Lower framing bundle,difference,0.1844,0.1842,-0.0002
+B: Sensory effect | Lower framing bundle,CI low,-0.0976,-0.0993,-0.0017
+B: Sensory effect | Lower framing bundle,CI high,0.4664,0.4663,-0.0001
+B: Sensory effect | Higher framing bundle,difference,0.6109,0.6106,-0.0004
+B: Sensory effect | Higher framing bundle,CI low,0.3499,0.3474,-0.0025
+B: Sensory effect | Higher framing bundle,CI high,0.8720,0.8724,+0.0004
