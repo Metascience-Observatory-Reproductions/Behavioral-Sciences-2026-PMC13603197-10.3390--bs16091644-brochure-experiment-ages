@@ -5,7 +5,7 @@
 - Every cell of the Study 2 analysis file `study2_experiment.csv` (640 participants x 31 columns, 19,840 cells) is reproduced by one Python program that seeds NumPy's legacy generator with `np.random.seed(123)` and draws the columns in order: condition codes, age, gender, latent scores and 21 seven-point items; the six scale scores are the means of their items.
 - The recipe: a shuffle of 160 copies of each of the four cells; age = round(35 + 11 z) kept within 18-70; gender = `np.random.choice` with probabilities .50/.47/.02/.01; each item = round(1 + 6 Phi(linear predictor + 0.6258 z)).
 - The paper presents these rows as the 640 respondents of "a 2 × 2 between-subjects brochure-style text-framing experiment hosted in Qualtrics and recruited through Prolific’s opt-in UK adult panel" (3.2.1). No passage in the article, its supplement or the authors' Zenodo package says the data were simulated.
-- The file gives exactly the paper's Study 2 statistics: age M = 34.90, SD = 10.28; the gender shares; all 40 numbers of Table 4; the 7 quoted contrasts with their 95% CIs; 45 printed numbers of Table 5; and Figure 3 (24 of 24 plotted values within +/-0.01).
+- The file gives exactly the paper's Study 2 statistics: age M = 34.90, SD = 10.28; the gender shares; all 40 numbers of Table 4; the 7 quoted contrasts with their 95% CIs; all 52 printed numbers of Table 5; and Figure 3 (24 of 24 plotted values within +/-0.01).
 
 ## Paper
 
@@ -209,7 +209,7 @@ Fig. 3 of Chatzigeorgiou et al. 2026 (CC BY 4.0), with the study2_experiment.csv
 3. **Cells.** 160 per cell, as printed.
 4. **Table 4.** 40 of 40 printed means and SDs equal the file's values.
 5. **Contrasts.** 7 of 7 contrasts quoted in 4.3 and the Table 4 note (difference and both CI ends) equal the file's values.
-6. **Table 5.** In Models A, B, C, D (full) and D (+ direct brochure interaction), 45 of 45 printed coefficients, HC3 SEs and R2 values equal the file's values. Model D (reduced) was not recomputed (its exact specification is not stated).
+6. **Table 5.** In Models A, B, C, D (reduced), D (full) and D (+ direct brochure interaction), 52 of 52 printed coefficients, HC3 SEs and R2 values equal the file's values. Model D (reduced) has the terms printed in its column (sensory, framing, temporal transportation; blank cells are omitted terms, per the table note) plus the controls.
 7. **Alpha.** Cronbach's alpha of INT1-INT3 is 0.78, as printed in 3.2.3.
 8. **Raw export (needs the Zenodo package in `sources/`).** The deposit's `Study2_Raw_Preclean_Experiment_Export.csv` has 708 rows (640 "Analytic", 20 "QCExcluded", 28 "Partial", 20 "NoConsent"). All 640 rows of `study2_experiment.csv` appear in it, but in another order: only 334 of 639 consecutive pairs of file rows keep their order in the export, about half, as for rows in random order. The generator order is the order of `study2_experiment.csv`, not of the export.
 
@@ -223,7 +223,6 @@ Fig. 3 of Chatzigeorgiou et al. 2026 (CC BY 4.0), with the study2_experiment.csv
 
 - Study 1 (`study1_survey.csv`, N = 520, in the same Supplementary Materials zip and Zenodo package) has not been reproduced. A CPU `rngdetect screen` (standard mode, version 0.6.1) of its `age` and `travel_km` columns and of items `SS1`, `TT1` and `AU1` found no match (`screen/`); its other 58 columns were not screened.
 - Supplementary tables built from Study 2 (S5, S6, S9 to S14, S18, S20) were not recomputed.
-- Model D (reduced) in Table 5 was not recomputed.
 
 ## Technical notes
 

@@ -123,6 +123,8 @@ MODELS = [  # name, outcome, regressors, labels, printed (coef, se) per label, p
      [(0.60, 0.11), (0.21, 0.12), (-0.26, 0.16)], 0.06),
     ("C: authenticity", AU, [s, t, s * t], ["sensory", "framing", "sens x fram"],
      [(0.15, 0.11), (0.19, 0.12), (0.33, 0.16)], 0.06),
+    ("D (reduced)", AU, [s, t, TT], ["sensory", "framing", "TT"],
+     [(0.21, 0.08), (0.31, 0.08), (0.19, 0.04)], 0.09),
     ("D (full)", AU, [s, t, TT, NA, NA * t], ["sensory", "framing", "TT", "NA", "NA x fram"],
      [(0.16, 0.08), (0.30, 0.08), (0.19, 0.04), (0.04, 0.05), (0.21, 0.08)], 0.12),
     ("D (+ interaction)", AU, [s, t, s * t, TT, NA, NA * t],
@@ -141,7 +143,7 @@ for name, y, regs, labs, printed, pr2 in MODELS:
     agree += int(round(r2, 2) == pr2)
     total += 1
     print(f"   Model {name}: " + "; ".join(parts) + f"; R2 {r2:.2f} vs {pr2:.2f}")
-print(f"   {agree} of {total} printed numbers of these five Table 5 columns equal the file's values")
+print(f"   {agree} of {total} printed numbers of the six Table 5 columns equal the file's values")
 
 
 # 7 ---------------------------------------------------------------------------------------
