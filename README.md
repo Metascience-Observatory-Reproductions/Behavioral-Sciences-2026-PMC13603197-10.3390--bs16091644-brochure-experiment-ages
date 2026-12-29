@@ -288,6 +288,7 @@ cover the rest of the reproduction.
 | `fit_constants.py` | linear programs that bound the item constants (NumPy, SciPy) |
 | `checks.py` | the paper's Study 2 statistics recomputed from the file |
 | `make_overlays.py` | Figure 3 comparison: writes `figure_comparison.csv` and `overlays/figure_3_overlay.png` |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv` | Figure 3 values read from the image vs recomputed from the file |
 | `overlays/figure_3_overlay.png` | Figure 3 as published, and with the file's values drawn on top |
 | `requirements.txt` | Python packages |
@@ -301,7 +302,7 @@ pip install -r requirements.txt
 python replay.py
 python checks.py
 python fit_constants.py
-python make_overlays.py   # needs the article PDF in sources/
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 

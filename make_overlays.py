@@ -21,6 +21,10 @@ from scipy import stats
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 PDF = "sources/10.3390--bs16091644.pdf"
 PAGE = 15  # 0-based: printed page 16
 
